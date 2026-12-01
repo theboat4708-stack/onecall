@@ -34,3 +34,6 @@ The enquiry form posts to the Formspree endpoint configured in `index.html`:
 `https://formspree.io/f/mljbqjao`
 
 In your Formspree dashboard, make sure `hello@oneeasycall.co.uk` is set as the notification recipient and that the address has been verified. Form delivery also depends on the Formspree account's settings and plan. The website uses Formspree's JSON response to show a success message only after an accepted submission.
+
+
+The quote/enquiry form does not include a file-upload field. Customers provide job details using the text area.

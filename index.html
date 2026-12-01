@@ -158,10 +158,10 @@
 
   <section class="contact section-pad" id="contact">
     <div class="container contact-grid">
-      <div class="contact-copy reveal"><p class="eyebrow">LET'S GET THOSE JOBS SORTED</p><h2>Got a list of jobs that <em>need doing?</em></h2><p>From the little things you've been putting off to the jobs you've never quite found time for, let OneCall help.</p><div class="contact-promise"><span>✳</span><div><strong>Tell us once. We'll take it from there.</strong><small>Share the details and a few photos if helpful. We'll review your enquiry and get back to you.</small></div></div><div class="contact-area"><span>⌖</span><div><strong>Our service area</strong><small>Serving customers across the Yorkshire area. Availability depends on your location and the work required.</small></div></div></div>
+      <div class="contact-copy reveal"><p class="eyebrow">LET'S GET THOSE JOBS SORTED</p><h2>Got a list of jobs that <em>need doing?</em></h2><p>From the little things you've been putting off to the jobs you've never quite found time for, let OneCall help.</p><div class="contact-promise"><span>✳</span><div><strong>Tell us once. We'll take it from there.</strong><small>Share the details of the job and we'll review your enquiry and get back to you.</small></div></div><div class="contact-area"><span>⌖</span><div><strong>Our service area</strong><small>Serving customers across the Yorkshire area. Availability depends on your location and the work required.</small></div></div></div>
       <div class="form-card reveal">
         <div class="form-heading"><p class="eyebrow">REQUEST A QUOTE</p><h3>Tell us what needs doing.</h3><p>Fill in the details below and we'll be in touch.</p></div>
-        <form id="enquiry-form" action="https://formspree.io/f/mljbqjao" method="POST" enctype="multipart/form-data">
+        <form id="enquiry-form" action="https://formspree.io/f/mljbqjao" method="POST">
           <input type="hidden" name="_subject" value="New OneCall website enquiry"><div class="form-honeypot" aria-hidden="true"><label>Leave this field empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
           <div class="form-row"><label>Full name *<input name="name" autocomplete="name" required placeholder="Your name"></label><label>Email address *<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label></div>
           <div class="form-row"><label>Postcode *<input name="postcode" autocomplete="postal-code" required placeholder="e.g. LS1 1AA"></label><label>Property type<select name="property"><option value="">Choose one</option><option>House</option><option>Flat / apartment</option><option>Rental property</option><option>Other</option></select></label></div>
@@ -181,8 +181,6 @@
             <label><input type="checkbox" name="services" value="Other"> Something else</label>
           </div></fieldset>
           <label class="block-label">Tell us a little more *<textarea name="details" rows="4" required placeholder="What needs doing? Include any useful details about the job..."></textarea></label>
-          <label class="block-label">Add photos (optional)<input id="photos" name="photos" type="file" accept="image/*" multiple></label>
-          <div id="file-preview" class="file-preview" aria-live="polite"></div>
           <label class="privacy-check"><input type="checkbox" name="privacy" required><span>I agree to the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a> and consent to being contacted about this enquiry. *</span></label>
           <p class="form-error" id="form-error" role="alert"></p>
           <button class="button form-submit" type="submit">Submit enquiry ↗</button>

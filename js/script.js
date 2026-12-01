@@ -34,35 +34,9 @@ if ('IntersectionObserver' in window) {
 }
 
 const form = document.getElementById('enquiry-form');
-const fileInput = document.getElementById('photos');
-const filePreview = document.getElementById('file-preview');
 const formError = document.getElementById('form-error');
 const successPanel = document.getElementById('form-success');
 const submitButton = form ? form.querySelector('button[type="submit"]') : null;
-
-if (fileInput && filePreview && formError) {
-  fileInput.addEventListener('change', () => {
-    filePreview.innerHTML = '';
-    const files = Array.from(fileInput.files || []);
-    if (files.length > 8) {
-      formError.textContent = 'Please select no more than 8 photos.';
-      fileInput.value = '';
-      return;
-    }
-    if (files.some(file => file.size > 8 * 1024 * 1024)) {
-      formError.textContent = 'Each photo must be 8MB or smaller.';
-      fileInput.value = '';
-      return;
-    }
-    formError.textContent = '';
-    files.forEach(file => {
-      const chip = document.createElement('span');
-      chip.className = 'file-chip';
-      chip.textContent = `${file.name} (${(file.size / 1024 / 1024).toFixed(1)}MB)`;
-      filePreview.appendChild(chip);
-    });
-  });
-}
 
 if (form && formError && successPanel) {
   form.addEventListener('submit', async event => {
@@ -116,10 +90,9 @@ if (form && formError && successPanel) {
 }
 
 const resetButton = document.getElementById('reset-form');
-if (resetButton && form && filePreview && formError && successPanel) {
+if (resetButton && form && formError && successPanel) {
   resetButton.addEventListener('click', () => {
     form.reset();
-    filePreview.innerHTML = '';
     formError.textContent = '';
     successPanel.hidden = true;
     form.hidden = false;
