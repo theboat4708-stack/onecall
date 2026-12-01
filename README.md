@@ -27,3 +27,10 @@ Then visit `http://localhost:8000`.
 
 ## Form integration
 The form handler is in `js/script.js`. Replace the demonstration-only success behaviour with a `fetch()` request to your secure backend. Handle uploads server-side, enforce file type and size limits there too, and never place private API keys in browser code.
+
+
+## Enquiry form
+The enquiry form posts to the Formspree endpoint configured in `index.html`:
+`https://formspree.io/f/mljbqjao`
+
+In your Formspree dashboard, make sure `hello@oneeasycall.co.uk` is set as the notification recipient and that the address has been verified. Form delivery also depends on the Formspree account's settings and plan. The website uses Formspree's JSON response to show a success message only after an accepted submission.

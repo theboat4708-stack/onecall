@@ -34,7 +34,7 @@
         <h1>One call. All those little jobs. <em>Sorted.</em></h1>
         <p class="hero-lede">From putting up shelves and assembling furniture to everyday repairs and garden jobs, OneCall makes looking after your home simpler.</p>
         <div class="hero-actions"><a class="button" href="#contact">Request a free quote ↗</a><a class="text-link" href="#services">Explore our services ↓</a></div>
-        <div class="hero-points"><span>✓ Jobs big and small</span><span>✓ One point of contact</span><span>✓ Home and garden</span></div>
+        <div class="hero-points"><span>✓ Jobs big and small</span><span>✓ One point of contact</span><span>✓ Home and garden</span><span>✓ Serving the Yorkshire area</span></div>
       </div>
       <div class="hero-visual reveal">
         <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Tradesperson carrying out a home improvement task">
@@ -64,7 +64,8 @@
         <article class="service-card reveal"><img src="images/garden-outdoor-concept.jpg" alt="Tidy garden and outdoor space"><div><small>06</small><h3>Garden &amp; outdoor jobs</h3><p>Outdoor furniture assembly, small repairs and general odd jobs.</p><a href="#contact">Enquire ↗</a></div></article>
         <article class="service-card reveal"><img src="https://images.unsplash.com/photo-1600210491369-e753d80a41f3?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Comfortable home with neatly arranged furniture"><div><small>07</small><h3>Moving &amp; lifting</h3><p>Moving furniture, rearranging rooms and shifting bulky items.</p><a href="#contact">Enquire ↗</a></div></article>
         <article class="service-card reveal"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Welcoming home interior"><div><small>08</small><h3>General odd jobs</h3><p>Miscellaneous DIY tasks and little projects around the home.</p><a href="#contact">Enquire ↗</a></div></article>
-        <article class="service-card reveal"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Cleaning supplies ready for a home clean"><div><small>09</small><h3>Home cleaning</h3><p>Everyday domestic cleaning, freshening up rooms and helping keep your home tidy.</p><a href="#contact">Enquire ↗</a></div></article>
+        <article class="service-card reveal"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Cleaning supplies ready for a home clean"><div><small>09</small><h3>Cleaning services</h3><p>Regular domestic cleaning, deep cleans, end-of-tenancy cleans, kitchen and bathroom cleaning, and one-off refreshes.</p><a href="#contact">Enquire ↗</a></div></article>
+        <article class="service-card reveal"><img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Website displayed on a desktop computer"><div><small>10</small><h3>Website design</h3><p>Simple, modern websites for small businesses, sole traders and local services.</p><a href="#contact">Enquire ↗</a></div></article>
       </div>
       <p class="services-footnote">Not sure if your job is something we can help with? <a href="#contact">Ask us anyway ↗</a></p>
     </div>
@@ -157,10 +158,11 @@
 
   <section class="contact section-pad" id="contact">
     <div class="container contact-grid">
-      <div class="contact-copy reveal"><p class="eyebrow">LET'S GET THOSE JOBS SORTED</p><h2>Got a list of jobs that <em>need doing?</em></h2><p>From the little things you've been putting off to the jobs you've never quite found time for, let OneCall help.</p><div class="contact-promise"><span>✳</span><div><strong>Tell us once. We'll take it from there.</strong><small>Share the details and a few photos if helpful. We'll review your enquiry and get back to you.</small></div></div><div class="contact-area"><span>⌖</span><div><strong>Our service area</strong><small>Local area to be confirmed</small></div></div></div>
+      <div class="contact-copy reveal"><p class="eyebrow">LET'S GET THOSE JOBS SORTED</p><h2>Got a list of jobs that <em>need doing?</em></h2><p>From the little things you've been putting off to the jobs you've never quite found time for, let OneCall help.</p><div class="contact-promise"><span>✳</span><div><strong>Tell us once. We'll take it from there.</strong><small>Share the details and a few photos if helpful. We'll review your enquiry and get back to you.</small></div></div><div class="contact-area"><span>⌖</span><div><strong>Our service area</strong><small>Serving customers across the Yorkshire area. Availability depends on your location and the work required.</small></div></div></div>
       <div class="form-card reveal">
         <div class="form-heading"><p class="eyebrow">REQUEST A QUOTE</p><h3>Tell us what needs doing.</h3><p>Fill in the details below and we'll be in touch.</p></div>
-        <form id="enquiry-form" novalidate>
+        <form id="enquiry-form" action="https://formspree.io/f/mljbqjao" method="POST" enctype="multipart/form-data">
+          <input type="hidden" name="_subject" value="New OneCall website enquiry"><div class="form-honeypot" aria-hidden="true"><label>Leave this field empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
           <div class="form-row"><label>Full name *<input name="name" autocomplete="name" required placeholder="Your name"></label><label>Email address *<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label></div>
           <div class="form-row"><label>Postcode *<input name="postcode" autocomplete="postal-code" required placeholder="e.g. LS1 1AA"></label><label>Property type<select name="property"><option value="">Choose one</option><option>House</option><option>Flat / apartment</option><option>Rental property</option><option>Other</option></select></label></div>
           <div class="form-row"><label>I'm a...<select name="customer"><option value="">Choose one</option><option>Homeowner</option><option>Tenant</option><option>Landlord</option><option>Other</option></select></label><label>When do you need the work?<select name="timeframe"><option value="">Choose one</option><option>As soon as possible</option><option>Within a week</option><option>Within a month</option><option>I'm flexible</option></select></label></div>
@@ -169,7 +171,14 @@
             <label><input type="checkbox" name="services" value="Shelves, pictures and mirrors"> Shelves, pictures &amp; mirrors</label><label><input type="checkbox" name="services" value="Curtains and blinds"> Curtains &amp; blinds</label>
             <label><input type="checkbox" name="services" value="TV mounting"> TV mounting</label><label><input type="checkbox" name="services" value="General repairs"> General repairs</label>
             <label><input type="checkbox" name="services" value="Bathroom sealing and grouting"> Sealing &amp; grouting</label><label><input type="checkbox" name="services" value="Garden and outdoor jobs"> Garden &amp; outdoor jobs</label>
-            <label><input type="checkbox" name="services" value="Moving and heavy lifting"> Moving &amp; lifting</label><label><input type="checkbox" name="services" value="Other"> Something else</label>
+            <label><input type="checkbox" name="services" value="Moving and heavy lifting"> Moving &amp; lifting</label>
+            <label><input type="checkbox" name="services" value="Regular domestic cleaning"> Regular domestic cleaning</label>
+            <label><input type="checkbox" name="services" value="Deep cleaning"> Deep cleaning</label>
+            <label><input type="checkbox" name="services" value="End of tenancy cleaning"> End-of-tenancy cleaning</label>
+            <label><input type="checkbox" name="services" value="Kitchen and bathroom cleaning"> Kitchen &amp; bathroom cleaning</label>
+            <label><input type="checkbox" name="services" value="One-off cleaning"> One-off cleaning</label>
+            <label><input type="checkbox" name="services" value="Website design"> Website design</label>
+            <label><input type="checkbox" name="services" value="Other"> Something else</label>
           </div></fieldset>
           <label class="block-label">Tell us a little more *<textarea name="details" rows="4" required placeholder="What needs doing? Include any useful details about the job..."></textarea></label>
           <label class="block-label">Add photos (optional)<input id="photos" name="photos" type="file" accept="image/*" multiple></label>
@@ -177,9 +186,9 @@
           <label class="privacy-check"><input type="checkbox" name="privacy" required><span>I agree to the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a> and consent to being contacted about this enquiry. *</span></label>
           <p class="form-error" id="form-error" role="alert"></p>
           <button class="button form-submit" type="submit">Submit enquiry ↗</button>
-          <p class="form-note">This demo form is not connected to an email service. Connect a secure backend before publishing.</p>
+          <p class="form-note">Your enquiry will be sent securely for processing. Please do not include sensitive personal or payment information.</p>
         </form>
-        <div class="form-success" id="form-success" hidden role="status"><span>✓</span><h3>Thanks for getting in touch.</h3><p>This is a demonstration only. Your message has not been sent because the form still needs a secure email or form-processing connection.</p><button class="button button-outline" id="reset-form" type="button">Back to form</button></div>
+        <div class="form-success" id="form-success" hidden role="status"><span>✓</span><h3>Thanks for getting in touch.</h3><p>Your enquiry has been submitted. We will be in touch as soon as we can.</p><button class="button button-outline" id="reset-form" type="button">Back to form</button></div>
       </div>
     </div>
   </section>
@@ -189,7 +198,7 @@
     <div><a class="brand brand-light" href="#top"><span class="brand-mark">⌂</span><span>OneCall<span class="brand-dot">.</span></span></a><p>One call. All those little jobs. Sorted. Everyday home and garden help, made simple.</p></div>
     <div class="footer-links"><h4>Explore</h4><a href="#services">Our services</a><a href="#how-it-works">How it works</a><a href="#about">About us</a><a href="#contact">Request a quote</a></div>
     <div class="footer-links"><h4>Services</h4><a href="#services">Furniture assembly</a><a href="#services">Wall fixings</a><a href="#services">General repairs</a><a href="#services">Garden jobs</a></div>
-    <div class="footer-links"><h4>Get in touch</h4><a href="#contact">Enquiry form</a><span>Service area to be confirmed</span></div>
+    <div class="footer-links"><h4>Get in touch</h4><a href="#contact">Enquiry form</a><span>Serving the Yorkshire area</span></div>
   </div>
   <div class="container footer-bottom"><span>© <span id="year"></span> OneCall. All rights reserved.</span><div><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms &amp; conditions</a></div><a href="#top">Back to top ↑</a></div>
 </footer>

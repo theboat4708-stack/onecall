@@ -33,3 +33,26 @@
 .comparison-range:focus-visible{opacity:1;outline:3px solid var(--teal);outline-offset:-4px}
 @media(max-width:900px){.comparison-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.comparison-grid{grid-template-columns:1fr}.comparison-slider{height:240px}}
+
+
+/* Mobile usability and touch-friendly controls */
+.form-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.button,.menu-toggle,.comparison-range,.primary-nav a{touch-action:manipulation}
+.button{min-height:46px}
+.menu-toggle{min-width:44px;min-height:44px;display:none;align-items:center;justify-content:center;cursor:pointer}
+.menu-toggle span{width:25px;height:2px}
+.benefit>span,.step>span,.contact-promise>span,.contact-area>span{flex-shrink:0}
+@media(max-width:720px){
+  .menu-toggle{display:flex}
+  .primary-nav a{font-size:14px;min-height:42px;display:flex;align-items:center}
+  .primary-nav .button{min-height:46px}
+  .hero-points{font-size:11px;gap:12px 14px}
+  .benefit>span,.step>span{width:48px;height:48px;font-size:23px}
+  .contact-promise>span,.contact-area>span{width:42px;height:42px;flex-basis:42px;font-size:21px}
+  .checkbox-grid label{min-height:34px;gap:9px;font-size:11px}
+  .checkbox-grid input,.privacy-check input{width:18px;height:18px;flex:0 0 18px}
+  .form-card input:not([type=checkbox]):not([type=file]),.form-card select,.form-card textarea{font-size:16px;min-height:44px}
+  .form-card input[type=file]{font-size:12px;min-height:42px}
+  .form-card label,.form-card legend{font-size:11px}
+  .form-submit{min-height:50px;font-size:13px}
+}
